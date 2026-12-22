@@ -3,14 +3,14 @@ const products = [
     {name: "Foundation", price: 38, category: "Makeup", image: "image/Foundation.jfif.jpeg"},
     {name: "Mascara", price: 19, category: "Makeup", image: "image/Mascara.jfif.jpeg"},
     {name: "Moisturizer", price: 32, category: "Skincare", image: "image/Moisturizer.jfif.jpeg"},
-    {name: "Vitamin C Serum", price: 45, category: "Skincare", image: "image/Vitamin C.jfif.jpeg"},
+    {name: "Vitamin C Serum", price: 45, category: "Skincare", image: "image/VitaminC.jfif.jpeg"},
     {name: "Cleanser", price: 18, category: "Skincare", image: "image/Cleanser.jfif.jpeg"},
     {name: "Sunscreen", price: 26, category: "Skincare", image: "image/Sunscreen.jfif.jpeg"},
     {name: "Rose Perfume", price: 89, category: "Fragrance", image: "image/Rose-perfum.jfif.jpeg"},
-    {name: "Citrus Perfume", price: 72, category: "Fragrance", image: "image/perfume.jfjf.jpeg"},
+    {name: "Citrus Perfume", price: 72, category: "Fragrance", image: "image/perfume.jfif.jpeg"},
     {name: "kérastase hair mask", price: 28, category: "Hair", image:"image/kérastase.hair-mask.jfif.jpeg"},
     {name: "kérastase shampoo", price: 21, category: "Hair", image:"image/kérastase.shampoo.jfif.jpeg" },
-    {name: "Charlotte Tilbury Blush", price: 34, category: "Makeup", image:"image/Charlotte-Tilbury.jfjf.jpeg"}
+    {name: "Charlotte Tilbury Blush", price: 34, category: "Makeup", image:"image/Charlotte-Tilbury.jfif.jpeg"}
 ];
 let cart = [];
 let wishlist = [];
