@@ -186,3 +186,38 @@ footer {
     position: relative;
     top: -10px;
 }
+img {
+    max-width: 100%;
+}
+
+#description img {
+    height: auto !important;
+}
+
+@media (max-width: 600px) {
+    .navbar { padding: 10px 5px; }
+    .navbar h2 { font-size: 26px; top: 0; }
+    .navbar li { font-size: 15px; margin: 5px; }
+
+    .hero { min-height: 60vh; padding: 60px 15px; }
+    .hero h1 { font-size: 30px; }
+    .hero p { font-size: 16px; }
+    .hero button { font-size: 16px; padding: 12px 24px; }
+
+    .page { padding: 20px 8px; }
+
+    /* 2 products gamb ba3d */
+    .product {
+        width: 44%;
+        margin: 2%;
+        padding: 8px;
+        box-sizing: border-box;
+    }
+    .product h3 { font-size: 15px; }
+    .product button { width: 100%; margin: 3px 0; padding: 10px 5px; }
+    .product-img { height: 130px; }
+
+    /* el cart */
+    th, td { padding: 4px; font-size: 12px; }
+    td button { padding: 6px 9px; margin: 2px; }
+}
