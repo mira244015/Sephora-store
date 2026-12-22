@@ -1,0 +1,188 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+}
+
+.promo {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.navbar {
+    background-color: white;
+    border-bottom: 1px solid gray;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.navbar li {
+    display: inline-block;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.navbar li:hover {
+    color: #d6336c;
+}
+
+.page {
+    display: none;
+    padding: 30px;
+    min-height: 70vh;
+    text-align:center;
+}
+
+.hero {
+    background-color: #f5d5e0;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #d6336c;
+}
+
+.product {
+    display: inline-block;
+    width: 160px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    vertical-align: top;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.picture {
+    padding: 60px 10px;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+form {
+    max-width: 350px;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, select {
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+form input, form select {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.link {
+    color: #d6336c;
+    cursor: pointer;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #f5d5e0;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+} 
+.product-img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    cursor: pointer;
+} 
+.hero {
+    background-image: url("image/sp.jfif.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.navbar {
+    background-image: url("image/sephora.jfif.jpeg");
+    background-size:cover;
+    background-position: center;
+}
+.navbar {
+    background-size: 100% 100%;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-color: white;
+}
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.navbar h2 {
+    font-size: 36px;
+}
+
+.navbar li {
+    font-size: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+.hero p {
+    font-size: 22px;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+.hero button {
+    font-size: 22px;
+    padding: 15px 35px;
+}
+.navbar h2 {
+    position: relative;
+    top: -10px;
+}

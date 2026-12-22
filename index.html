@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sephoria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div class="promo">Free shipping on orders over $50</div>
+
+    <div class="navbar">
+        <h2>SEPHORA</h2>
+
+        <ul>
+            <li onclick="showPage('home')">Home</li>
+            <li onclick="showPage('products')">Products</li>
+            <li onclick="showPage('wishlist')">Wishlist</li>
+            <li onclick="showPage('cart')">Cart</li>
+            <li onclick="showPage('signin')">Sign in</li>
+        </ul>
+
+        <p id="welcome"></p>
+    </div>
+
+    <!-- Landing Page -->
+
+    <div id="home" class="page">
+        <div class="hero">
+            <h1>Discover Your Beauty</h1>
+            <p>Makeup, Skincare, Fragrance and Hair Care</p>
+            <button onclick="showPage('products')">
+                Shop Now
+            </button>
+        </div>
+    </div>
+
+    <!-- Products Page -->
+
+    <div id="products" class="page">
+        <h1>Our Products</h1>
+
+        <input type="search" id="search"
+               placeholder="Search products"
+               oninput="showProducts()">
+
+        <select id="category" onchange="showProducts()">
+            <option>All</option>
+            <option>Makeup</option>
+            <option>Skincare</option>
+            <option>Fragrance</option>
+            <option>Hair</option>
+        </select>
+
+        <div id="productList"></div>
+    </div>
+
+    <!-- Product Description -->
+
+    <div id="details" class="page">
+        <div id="description"></div>
+
+        <button onclick="showPage('products')">
+            Back to Products
+        </button>
+    </div>
+
+    <!-- Sign In -->
+
+    <div id="signin" class="page">
+        <h1>Sign In</h1>
+
+        <form onsubmit="return signIn()">
+            <label>Email</label>
+            <input type="email" id="loginEmail" required>
+
+            <label>Password</label>
+            <input type="password" id="loginPassword" required>
+
+            <button type="submit">Sign In</button>
+        </form>
+
+        <p onclick="showPage('signup')" class="link">
+            Create an Account
+        </p>
+    </div>
+
+    <!-- Sign Up -->
+
+    <div id="signup" class="page">
+        <h1>Create Account</h1>
+
+        <form onsubmit="return signUp()">
+            <label>Full Name</label>
+            <input type="text" id="name" required>
+
+            <label>Email</label>
+            <input type="email" id="email" required>
+
+            <label>Password</label>
+            <input type="password" id="password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirm" required>
+
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+
+    <!-- Wishlist -->
+
+    <div id="wishlist" class="page">
+        <h1>My Wishlist</h1>
+        <div id="wishList"></div>
+    </div>
+
+    <!-- Cart -->
+
+    <div id="cart" class="page">
+        <h1>Shopping Cart</h1>
+
+        <table>
+            <tr>
+                <th>Product</th>
+                <th>Quantity</th>
+                <th>Price</th>
+                <th>Remove</th>
+            </tr>
+
+            <tbody id="cartList"></tbody>
+        </table>
+
+        <h3 id="total"></h3>
+
+        <button onclick="showPage('checkout')">
+            Checkout
+        </button>
+    </div>
+
+    <!-- Checkout -->
+
+    <div id="checkout" class="page">
+        <h1>Checkout</h1>
+
+        <form onsubmit="return placeOrder()">
+            <label>Full Name</label>
+            <input type="text" required>
+
+            <label>Phone</label>
+            <input type="tel" required>
+
+            <label>Address</label>
+            <input type="text" required>
+
+            <label>City</label>
+            <input type="text" required>
+
+            <label>Payment Method</label>
+
+            <select>
+                <option>Cash on Delivery</option>
+                <option>Credit Card (Demo)</option>
+            </select>
+
+            <h3 id="checkoutTotal"></h3>
+
+            <button type="submit">Place Order</button>
+        </form>
+    </div>
+
+    <footer>
+        ©️ 2026 SEPHORA
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
